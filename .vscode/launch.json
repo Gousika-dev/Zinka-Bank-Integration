@@ -1,0 +1,47 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Attach: Agent on Microsoft cloud sandbox",
+            "type": "al",
+            "request": "attach",
+            "environmentType": "Sandbox",
+            "environmentName": "sandbox",
+            "breakOnError": "All",
+            "breakOnRecordWrite": "None",
+            "enableSqlInformationDebugger": true,
+            "enableLongRunningSqlStatements": true,
+            "longRunningSqlStatementsThreshold": 500,
+            "numberOfSqlStatements": 10,
+            "breakOnNext": "Agent",
+            "userId": "JAYARAJA.SHETTY",
+            "useMcpServerForDebugging": true
+        },
+        {
+            "name": "Microsoft cloud sandbox",
+            "request": "launch",
+            "type": "al",
+                    "environmentType": "Sandbox",
+            "environmentName": "Zinka_SB_19042026",
+            "tenant": "3d83a7eb-3809-4eed-921d-7896b1ae7d0f",
+            "startupObjectId": 18550,
+            "startupObjectType": "Page",
+            "breakOnError": "All",
+            "launchBrowser": true,
+            "enableLongRunningSqlStatements": true,
+            "enableSqlInformationDebugger": true
+            //"schemaUpdateMode": "ForceSync"
+        },
+        {
+            "name":"Snapshot Debug - Sandbox",
+            "type": "al",
+            "request": "snapshotInitialize",
+                "environmentType": "Sandbox",
+            "environmentName": "Zinka_SB_19042026",
+            "breakOnNext": "WebClient",
+            "executionContext": "DebugAndProfile",
+               "userId": "JAYARAJA.SHETTY",
+                      "tenant": "3d83a7eb-3809-4eed-921d-7896b1ae7d0f"
+        }
+    ]
+}
